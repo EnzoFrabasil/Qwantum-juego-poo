@@ -1,0 +1,151 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36" version="29.3.8">
+  <diagram name="Página-1" id="GGir2C_dV957sR-2Ua3j">
+    <mxGraphModel dx="3391" dy="1037" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2StDwY2d-kg0sf76CTaP-7" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="AdministradorPersistencia" vertex="1">
+          <mxGeometry height="160" width="300" x="-1600" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="2StDwY2d-kg0sf76CTaP-8" parent="2StDwY2d-kg0sf76CTaP-7" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="- archivoPartidas : String {final}" vertex="1">
+          <mxGeometry height="24" width="300" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="2StDwY2d-kg0sf76CTaP-9" parent="2StDwY2d-kg0sf76CTaP-7" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" value="" vertex="1">
+          <mxGeometry height="8" width="300" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="2StDwY2d-kg0sf76CTaP-10" parent="2StDwY2d-kg0sf76CTaP-7" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;- leerLista() : List&amp;lt;PartidaPersistida&amp;gt;&lt;/div&gt;&lt;div&gt;- escribirLista(lista : List&amp;lt;PartidaPersistida&amp;gt;) : void&lt;/div&gt;&lt;div&gt;+ guardarPartida(partida : PartidaPersistida) : boolean&lt;/div&gt;&lt;div&gt;+ cargarPartidas() : PartidaPersistida[]&lt;/div&gt;&lt;div&gt;+ eliminarPartidaPorId(id : int) : boolean&lt;/div&gt;&lt;div&gt;+ generarIdPartida() : int&lt;/div&gt;" vertex="1">
+          <mxGeometry height="102" width="300" y="58" as="geometry" />
+        </mxCell>
+        <mxCell id="2StDwY2d-kg0sf76CTaP-11" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="IdPersistencia" vertex="1">
+          <mxGeometry height="120" width="270" x="-1585" y="540" as="geometry" />
+        </mxCell>
+        <mxCell id="2StDwY2d-kg0sf76CTaP-12" parent="2StDwY2d-kg0sf76CTaP-11" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="- ARCHIVO_ID : String {static, final}" vertex="1">
+          <mxGeometry height="26" width="270" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="2StDwY2d-kg0sf76CTaP-13" parent="2StDwY2d-kg0sf76CTaP-11" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" value="" vertex="1">
+          <mxGeometry height="8" width="270" y="52" as="geometry" />
+        </mxCell>
+        <mxCell id="2StDwY2d-kg0sf76CTaP-14" parent="2StDwY2d-kg0sf76CTaP-11" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;+ cargarUltimoId() : int {static}&lt;/div&gt;&lt;div&gt;- guardarUltimoId(id : int) : void {static}&lt;/div&gt;&lt;div&gt;+ generarNuevoId() : int {static}&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="270" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="2StDwY2d-kg0sf76CTaP-15" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="PartidaPersistida" vertex="1">
+          <mxGeometry height="380" width="400" x="-1195" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="2StDwY2d-kg0sf76CTaP-16" parent="2StDwY2d-kg0sf76CTaP-15" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;- serialVersionUID : long {static, final}&lt;/div&gt;&lt;div&gt;- id : int {final}&lt;/div&gt;&lt;div&gt;- nombrePartida : String {final}&lt;/div&gt;&lt;div&gt;- fechaHoraCreacion : String {final}&lt;/div&gt;&lt;div&gt;- rondaActual : int {final}&lt;/div&gt;&lt;div&gt;- nombres : String[4] {final}&lt;/div&gt;&lt;div&gt;- tablas : TablaGeneral[4] {final}&lt;/div&gt;&lt;div&gt;- indiceJugadorActual : int {final}&lt;/div&gt;&lt;div&gt;- resultadosXColor : int[][] {final}&lt;/div&gt;" vertex="1">
+          <mxGeometry height="144" width="400" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="2StDwY2d-kg0sf76CTaP-17" parent="2StDwY2d-kg0sf76CTaP-15" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" value="" vertex="1">
+          <mxGeometry height="8" width="400" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="2StDwY2d-kg0sf76CTaP-18" parent="2StDwY2d-kg0sf76CTaP-15" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;+ PartidaPersistida(id : int, nombrePartida : String, rondaActual : int,&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp;nombres : String[], tablas : TablaGeneral[],&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp;indiceJugadorActual : int, resultadosXColor : int[][])&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;- generarFecha() : String&lt;/div&gt;&lt;div&gt;+ getNombres() : String[]&lt;/div&gt;&lt;div&gt;+ getTablas() : TablaGeneral[]&lt;/div&gt;&lt;div&gt;+ getIndiceJugadorActual() : int&lt;/div&gt;&lt;div&gt;+ getRondaActual() : int&lt;/div&gt;&lt;div&gt;+ getResultadosXColor() : int[][]&lt;/div&gt;&lt;div&gt;+ getNombre() : String&lt;/div&gt;&lt;div&gt;+ getid() : int&lt;/div&gt;&lt;div&gt;+ getCantidadJugadores() : int&lt;/div&gt;" vertex="1">
+          <mxGeometry height="202" width="400" y="178" as="geometry" />
+        </mxCell>
+        <mxCell id="2StDwY2d-kg0sf76CTaP-20" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="RankingHistorico" vertex="1">
+          <mxGeometry height="130" width="300" x="-850" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="2StDwY2d-kg0sf76CTaP-21" parent="2StDwY2d-kg0sf76CTaP-20" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="- archivo : String {final}" vertex="1">
+          <mxGeometry height="26" width="300" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="2StDwY2d-kg0sf76CTaP-22" parent="2StDwY2d-kg0sf76CTaP-20" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" value="" vertex="1">
+          <mxGeometry height="8" width="300" y="52" as="geometry" />
+        </mxCell>
+        <mxCell id="2StDwY2d-kg0sf76CTaP-23" parent="2StDwY2d-kg0sf76CTaP-20" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;- leer() : List&amp;lt;RankingHistoricoJugador&amp;gt;&lt;/div&gt;&lt;div&gt;- guardar(lista : List&amp;lt;RankingHistoricoJugador&amp;gt;) : void&lt;/div&gt;&lt;div&gt;+ sumarPuntos(nombre : String, puntos : int) : void&lt;/div&gt;&lt;div&gt;+ obtenerRanking() : List&amp;lt;RankingHistoricoJugador&amp;gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="70" width="300" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="2StDwY2d-kg0sf76CTaP-28" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="ServicioPersistencia" vertex="1">
+          <mxGeometry height="240" width="400" x="-1630" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="2StDwY2d-kg0sf76CTaP-29" parent="2StDwY2d-kg0sf76CTaP-28" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="- admin : AdministradorPersistencia" vertex="1">
+          <mxGeometry height="24" width="400" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="2StDwY2d-kg0sf76CTaP-30" parent="2StDwY2d-kg0sf76CTaP-28" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" value="" vertex="1">
+          <mxGeometry height="8" width="400" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="2StDwY2d-kg0sf76CTaP-31" parent="2StDwY2d-kg0sf76CTaP-28" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;+ exportarPartida(idActual : int, nombrePartida : String,&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp;jugadores : List&amp;lt;Jugador&amp;gt;, jugadorActual : Jugador,&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp;rondaActual : int, resultadosXColor : int[][]) : PartidaPersistida&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;+ guardarPartida(idActual : int, nombrePartida : String,&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; jugadores : List&amp;lt;Jugador&amp;gt;, turnos : ServicioTurnos,&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; procesador : ProcesadorResultadosDados) : PartidaPersistida&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;+ cargarPartidaPorId(id : int) : PartidaPersistida&lt;/div&gt;&lt;div&gt;+ cargarPartidaPorIndice(indice : int) : PartidaPersistida&lt;/div&gt;&lt;div&gt;+ eliminarPorId(id : int) : void&lt;/div&gt;&lt;div&gt;+ obtenerPartidas() : String[]&lt;/div&gt;" vertex="1">
+          <mxGeometry height="182" width="400" y="58" as="geometry" />
+        </mxCell>
+        <mxCell id="2StDwY2d-kg0sf76CTaP-32" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="RankingHistoricoJugador" vertex="1">
+          <mxGeometry height="150" width="210" x="-770" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="2StDwY2d-kg0sf76CTaP-33" parent="2StDwY2d-kg0sf76CTaP-32" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;- serialVersionUID : long {static, final}&lt;/div&gt;&lt;div&gt;- nombreJugador : String&lt;/div&gt;&lt;div&gt;- puntosAcumulados : int&lt;/div&gt;" vertex="1">
+          <mxGeometry height="54" width="210" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="2StDwY2d-kg0sf76CTaP-34" parent="2StDwY2d-kg0sf76CTaP-32" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" value="" vertex="1">
+          <mxGeometry height="8" width="210" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="2StDwY2d-kg0sf76CTaP-35" parent="2StDwY2d-kg0sf76CTaP-32" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;- serialVersionUID : long {static, final}&lt;/div&gt;&lt;div&gt;- nombreJugador : String&lt;/div&gt;&lt;div&gt;- puntosAcumulados : int&lt;/div&gt;" vertex="1">
+          <mxGeometry height="62" width="210" y="88" as="geometry" />
+        </mxCell>
+        <mxCell id="2StDwY2d-kg0sf76CTaP-36" edge="1" parent="1" style="endArrow=blockThin;html=1;endSize=12;startArrow=diamondThin;startSize=14;startFill=1;edgeStyle=orthogonalEdgeStyle;align=left;verticalAlign=bottom;rounded=0;entryX=0.463;entryY=-0.014;entryDx=0;entryDy=0;entryPerimeter=0;endFill=1;" target="2StDwY2d-kg0sf76CTaP-7" value="">
+          <mxGeometry relative="1" x="-1" y="3" as="geometry">
+            <mxPoint x="-1461" y="260" as="sourcePoint" />
+            <mxPoint x="-1350" y="280" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="2StDwY2d-kg0sf76CTaP-39" edge="1" parent="1" source="2StDwY2d-kg0sf76CTaP-8" style="endArrow=blockThin;html=1;endSize=12;startArrow=diamondThin;startSize=14;startFill=0;edgeStyle=orthogonalEdgeStyle;align=left;verticalAlign=bottom;rounded=0;entryX=-0.004;entryY=0.181;entryDx=0;entryDy=0;entryPerimeter=0;endFill=1;exitX=1.005;exitY=1.104;exitDx=0;exitDy=0;exitPerimeter=0;" target="2StDwY2d-kg0sf76CTaP-16" value="">
+          <mxGeometry relative="1" x="-1" y="3" as="geometry">
+            <mxPoint x="-942" y="-30" as="sourcePoint" />
+            <mxPoint x="-942" y="28" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="2StDwY2d-kg0sf76CTaP-44" edge="1" parent="1" source="2StDwY2d-kg0sf76CTaP-15" style="endArrow=block;endFill=1;html=1;edgeStyle=orthogonalEdgeStyle;align=left;verticalAlign=top;rounded=0;exitX=0.413;exitY=-0.007;exitDx=0;exitDy=0;exitPerimeter=0;" value="">
+          <mxGeometry relative="1" x="-1" as="geometry">
+            <Array as="points">
+              <mxPoint x="-1030" y="290" />
+              <mxPoint x="-1030" y="290" />
+            </Array>
+            <mxPoint x="-1200" y="280" as="sourcePoint" />
+            <mxPoint x="-1030" y="240" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="2StDwY2d-kg0sf76CTaP-45" parent="1" style="html=1;whiteSpace=wrap;" value="TablaGeneral" vertex="1">
+          <mxGeometry height="50" width="110" x="-1080" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="2StDwY2d-kg0sf76CTaP-49" edge="1" parent="1" source="2StDwY2d-kg0sf76CTaP-31" style="endArrow=open;endSize=12;dashed=1;html=1;rounded=0;entryX=-0.01;entryY=0.793;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0.013;exitY=1.021;exitDx=0;exitDy=0;exitPerimeter=0;" target="2StDwY2d-kg0sf76CTaP-12" value="">
+          <mxGeometry relative="1" width="160" x="0.2206" y="-80" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="-1625" y="587" />
+            </Array>
+            <mxPoint x="-1652" y="585" as="sourcePoint" />
+            <mxPoint x="-1651" y="530" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="2StDwY2d-kg0sf76CTaP-50" edge="1" parent="1" source="2StDwY2d-kg0sf76CTaP-10" style="endArrow=open;endSize=12;dashed=1;html=1;rounded=0;entryX=0.342;entryY=0.003;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0.358;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;" target="2StDwY2d-kg0sf76CTaP-11" value="">
+          <mxGeometry relative="1" width="160" x="0.2206" y="-80" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="-1492" y="509.3299999999999" />
+            </Array>
+            <mxPoint x="-1542" y="509.3299999999999" as="sourcePoint" />
+            <mxPoint x="-1455" y="509.3299999999999" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="2StDwY2d-kg0sf76CTaP-51" parent="1" style="html=1;whiteSpace=wrap;" value="ModeloJuego" vertex="1">
+          <mxGeometry height="50" width="110" x="-1090" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="2StDwY2d-kg0sf76CTaP-53" edge="1" parent="1" source="2StDwY2d-kg0sf76CTaP-51" style="endArrow=blockThin;html=1;endSize=12;startArrow=diamondThin;startSize=14;startFill=1;edgeStyle=orthogonalEdgeStyle;align=left;verticalAlign=bottom;rounded=0;entryX=1.004;entryY=1.168;entryDx=0;entryDy=0;entryPerimeter=0;endFill=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" target="2StDwY2d-kg0sf76CTaP-29" value="">
+          <mxGeometry relative="1" x="-1" y="3" as="geometry">
+            <mxPoint x="-1150" y="46" as="sourcePoint" />
+            <mxPoint x="-1150" y="104" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="2StDwY2d-kg0sf76CTaP-54" edge="1" parent="1" style="endArrow=open;endSize=12;dashed=1;html=1;rounded=0;" value="Use">
+          <mxGeometry relative="1" width="160" as="geometry">
+            <mxPoint x="-980" y="70" as="sourcePoint" />
+            <mxPoint x="-850" y="70" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="2StDwY2d-kg0sf76CTaP-55" edge="1" parent="1" source="2StDwY2d-kg0sf76CTaP-23" style="endArrow=block;endFill=1;html=1;edgeStyle=orthogonalEdgeStyle;align=left;verticalAlign=top;rounded=0;exitX=0.496;exitY=1.008;exitDx=0;exitDy=0;exitPerimeter=0;" value="">
+          <mxGeometry relative="1" x="-1" as="geometry">
+            <Array as="points">
+              <mxPoint x="-700" y="181" />
+            </Array>
+            <mxPoint x="-700" y="200" as="sourcePoint" />
+            <mxPoint x="-700" y="220" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

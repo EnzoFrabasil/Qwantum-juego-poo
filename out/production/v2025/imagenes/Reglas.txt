@@ -1,0 +1,9 @@
+QWANTUM:
+
+Los dados:
+Hay un dado blanco normal (con números del 1 al 6) así como seis dados de colores especiales. Cada dado de colores muestra números del 1 al 6 en los colores rojo, amarillo, azul y violeta. Los números de los dados de colores, no obstante, no van siempre del 1 al 6, sino que están distribuidos de forma diferente
+
+Introducir números:
+Durante el juego, cada uno de los jugadores introduce números en las cuatro hileras horizontales de colores de su hoja. En cada hilera de colores, en principio los números deberán introducirse de izquierda a derecha-no se permiten los huecos. Los números deben ir aumentando a lo largo de cada hilera de colores de la izquierda a la derecha, si bien solo hasta la línea gruesa: a partir de esta, deberán ser cada vez menores. Cada jugador podrá decidir libremente cuándo y en qué hilera de colores introduce los números. Así, por ejemplo, puede introducir primero un número en la hilera amarilla, después otro en la hilera violeta, después otro de nuevo en la línea amarilla, otro más en la amarilla, después uno en la hilera roja, etc.
+
+Si un jugador ha completado una columna vertical, se le abonarán como puntos de in- mediato el segundo valor más bajo de esta columna, que se anotará directamente debajo, en el campo en blanco.
